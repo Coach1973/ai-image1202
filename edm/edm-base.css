@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans CJK TC","Noto Sans TC",sans-serif;color:#f6f1ea;background:#1d1a17}
+.card{position:relative;overflow:hidden;background:#1d1a17;
+ background-image:radial-gradient(#3a332c 2.5px,transparent 2.6px);background-size:36px 36px}
+.serif{font-family:"Noto Serif CJK TC","Noto Serif TC",serif}
+.ring{position:absolute;border:3px solid #b08d57;border-radius:50%}
+.kick{display:inline-block;border:2px solid #b08d57;color:#e3c79a;padding:.3em .8em;letter-spacing:.12em}
+.t1{font-weight:900;line-height:1.18;letter-spacing:.02em}
+.t1 em{font-style:normal;color:#e86a55}
+.meta{border-top:2px solid #5a4f44}
+.meta div{display:flex;gap:.8em;padding:.45em 0;border-bottom:2px solid #3a332c}
+.meta b{color:#e3c79a;min-width:4em;font-weight:700}
+.price{color:#fff}.price s{opacity:.7}
+.cta{display:inline-block;background:#c2452d;color:#fff;font-weight:700;padding:.5em 1.1em;border-radius:999px}
+.host{opacity:.85}

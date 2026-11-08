@@ -1,0 +1,112 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/img-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "4:5",
+    "ref": "無",
+    "prompt": "A confident Taiwanese professional woman in her 40s, elegant tailored blazer, half-length portrait, the left half of the frame is a real photographic portrait while the right half dissolves into a fine grid of glowing golden data particles on deep charcoal, a thin rouge-red circular ring floating near her shoulder, symbolizing AI refining personal image. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "真實人像一半化為 AI 金色光點，象徵用 AI 優化個人形象",
+    "alt": "一半真實人像、一半 AI 光點的形象主視覺"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/img-002.webp",
+    "section": "痛點共鳴",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "A row of five business people standing side by side in a bright modern office lobby, four slightly out of focus and muted, one in the middle sharply in focus with polished, well-styled appearance, subtle rouge-red frame of light around that person, shot at eye level. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "一排人中只有一位形象出眾、被注意到",
+    "alt": "一排職場人士中，只有一位被注意到"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/img-003.webp",
+    "section": "你會帶走什麼",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Split mirror composition: left side shows a woman's side profile looking into an elegant round mirror in a bright ivory studio, right side the mirror reflection becomes a dark charcoal boardroom with a subtle rising golden chart glow and a team presenting, seamless vertical split, cinematic. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "鏡子一側是個人形象，另一側是公司競爭力",
+    "alt": "個人側臉與公司成長以鏡面分割呈現"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/img-004.webp",
+    "section": "講座流程",
+    "type": "實景修飾",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "A small elegant seminar room with about twenty adult participants at tables using laptops and smartphones, a speaker gesturing toward a large screen with soft abstract visuals, warm afternoon light, attentive and friendly atmosphere, shot from the back corner. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "講座現場，學員邊聽邊用手機筆電實作",
+    "alt": "小型講座教室中學員用筆電手機實作 AI"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/img-005.webp",
+    "section": "主辦單位",
+    "type": "概念",
+    "ratio": "1:1",
+    "ref": "無",
+    "prompt": "An elegant image-design studio corner: a full-length mirror, a rack of neatly arranged tailored clothes in neutral tones, fabric color swatches and a tablet on a wooden table, soft daylight, calm and professional. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "形象設計工作室一角，代表主辦協會",
+    "alt": "形象設計工作室一角，象徵主辦協會"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/img-006.webp",
+    "section": "場次與費用・地點",
+    "type": "實景修飾",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Entrance of a modern boutique event venue on a Taipei street at late afternoon, glass doors, warm interior lights, a few well-dressed people walking in, shallow depth of field. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "講座場地入口，等地點確定後可換成實景照",
+    "alt": "城市街景中的講座場地入口"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/img-007.webp",
+    "section": "常見問題",
+    "type": "圖解背景",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Minimal still life: two smooth speech-bubble shaped ceramic objects on an ivory table, one sand-colored and one charcoal, soft shadows, plenty of negative space, calm editorial product photography. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "兩個對話框物件，象徵問答",
+    "alt": "兩個對話框，象徵問答交流"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/img-008.webp",
+    "section": "轉傳區・直式海報背景",
+    "type": "圖解背景",
+    "ratio": "4:5",
+    "ref": "無",
+    "prompt": "Dark charcoal background with a subtle dotted texture, a thin golden circular halo and an elegant line-art side profile of a human face drawn in ivory light, generous empty space in the lower half for overlaid typography, luxurious and minimal. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "直式海報背景，文字由網頁疊上",
+    "alt": "深色背景、金色光環與人像側臉線條（直式）"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/img-009.webp",
+    "section": "轉傳區・橫式海報背景",
+    "type": "圖解背景",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Wide dark charcoal background with a subtle dotted texture, a thin golden circular halo and an elegant ivory line-art side profile of a human face placed on the right third, the left two-thirds kept empty for overlaid typography, luxurious and minimal. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "橫式海報背景，左側留白放標題",
+    "alt": "深色背景、金色光環與人像側臉線條（橫式）"
+  },
+  {
+    "id": "IMG-010",
+    "file": "images/img-010.webp",
+    "section": "線上報名",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Top-down view of a tidy desk: a smartphone showing a simple blank form screen, a cup of coffee, a fountain pen and a small rouge-red ribbon, ivory linen tablecloth, soft morning light, sense of a decision made. Editorial fashion-magazine photography, warm ivory, sand and deep charcoal palette with a single muted rouge-red accent, soft natural window light, refined and elegant, Taiwanese / East Asian subjects, no text, no letters, no numbers, no watermark, no logo.",
+    "caption": "報名情境，桌上手機與筆",
+    "alt": "桌上的手機報名畫面與鋼筆"
+  }
+]

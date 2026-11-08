@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用AI優化個人形象和提高公司競爭力｜12/02（三）14:00–17:00｜台灣形象設計發展協會</title>
+<meta name="description" content="12/02（三）14:00–17:00，台灣形象設計發展協會主辦。一個下午，學會用 AI 打理個人形象、提升公司競爭力。會員 NT$400／非會員 NT$600，線上報名。">
+<meta property="og:title" content="用AI優化個人形象和提高公司競爭力｜12/02（三）下午">
+<meta property="og:description" content="一個下午，讓別人第一眼記住你，也讓你的公司先一步被看見。會員 NT$400／非會員 NT$600。">
+<meta property="og:image" content="edm/ai-image-1202-edm-landscape.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#f6f1ea; --sand:#e7dccb; --sand2:#d9cbb6; --ink:#1d1a17; --ink2:#2b2622;
+  --muted:#5b5249; --rouge:#a3352b; --rouge-hi:#c2452d; --gold:#e3c79a; --line:#cdbfab;
+  --serif:"Noto Serif TC","Noto Serif CJK TC",serif;
+  --sans:"Noto Sans TC","Noto Sans CJK TC",system-ui,sans-serif;
+  --wrap:1180px; --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 22px/1.75 var(--sans);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0;letter-spacing:.01em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--rouge-hi);outline-offset:3px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(246,241,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:78px}
+.brand{font:700 22px/1.2 var(--serif);text-decoration:none;white-space:nowrap}
+.brand small{display:block;font:500 20px/1.2 var(--sans);color:var(--muted)}
+.nav{display:flex;gap:22px;margin-left:auto;align-items:center}
+.nav a{text-decoration:none;font-size:20px;font-weight:500;color:var(--ink2)}
+.nav a:hover{color:var(--rouge)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;min-height:52px;padding:0 1.15em;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 20px/1 var(--sans);text-decoration:none;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.btn.primary:hover{background:#8c2c23}
+.btn.light{border-color:var(--ivory);color:var(--ivory)}
+.btn.light:hover{background:var(--ivory);color:var(--ink)}
+.mreg{display:none}
+.burger{display:none;width:52px;height:52px;border:2px solid var(--ink);border-radius:12px;background:none;font-size:24px;cursor:pointer}
+@media (max-width:980px){
+  .nav{display:none;position:absolute;left:0;right:0;top:78px;background:var(--ivory);flex-direction:column;align-items:stretch;padding:12px 28px 24px;border-bottom:1px solid var(--line);gap:0}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:22px}
+  .nav .btn{margin-top:16px;border-bottom:0;padding:0 1em}
+  .burger{display:block}
+  .mreg{display:inline-flex;margin-left:auto;min-height:48px}
+}
+
+/* hero */
+.hero{position:relative;padding:40px 0 72px;overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.kicker{display:inline-flex;gap:.6em;align-items:center;font-size:20px;font-weight:700;letter-spacing:.08em;color:var(--rouge);border:2px solid var(--rouge);padding:.25em .8em;border-radius:6px}
+.hero h1{font-size:clamp(36px,4.6vw,66px);font-weight:900;margin:18px 0 16px;letter-spacing:0}
+.hero h1 em{font-style:normal;color:var(--rouge)}
+.hero h1 .split{display:block;white-space:nowrap}
+.lede{font-size:24px;color:var(--ink2);max-width:30em}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:22px 0 22px;border-top:2px solid var(--ink)}
+.facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){padding-right:18px}
+.facts dt{font-size:20px;color:var(--muted);font-weight:500}
+.facts dd{margin:0;font-weight:700;font-size:22px}
+.facts .tbd{color:var(--rouge)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.hero-fig{position:relative;max-width:430px;margin-left:auto!important}
+.hero-fig img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--sand2)}
+.datebadge{position:absolute;left:-28px;top:28px;background:var(--ink);color:var(--ivory);padding:18px 24px;border-radius:12px;font-family:var(--serif);box-shadow:0 18px 40px rgba(29,26,23,.25)}
+.datebadge b{display:block;font-size:56px;line-height:1;color:var(--gold)}
+.datebadge span{font:500 20px/1.4 var(--sans)}
+.countdown{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:18px 22px;background:var(--ink);color:var(--ivory);border-radius:var(--r)}
+.countdown .lbl{font-size:20px;color:var(--gold);font-weight:700}
+.cd{display:flex;gap:16px}
+.cd div{text-align:center;min-width:64px}
+.cd b{display:block;font:900 40px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+.cd span{font-size:20px;opacity:.85}
+.cd-state{font-size:22px;font-weight:700}
+.quick{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.quick .btn{min-height:48px}
+
+/* sections */
+section{padding:96px 0}
+.eyebrow{font-size:20px;font-weight:700;letter-spacing:.12em;color:var(--rouge);margin-bottom:12px}
+.dark .eyebrow{color:var(--gold)}
+.sec-h{font-size:clamp(36px,4.2vw,56px);font-weight:900;margin-bottom:18px}
+.sec-p{font-size:22px;color:var(--muted);max-width:38em}
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .sec-p{color:#d9cbb6}
+.sand{background:var(--sand)}
+
+/* pain */
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:44px}
+.pain-grid figure{margin:0;position:sticky;top:110px}
+.pain-grid figure img{border-radius:var(--r);aspect-ratio:16/9;object-fit:cover;width:100%}
+.pains{list-style:none;padding:0;margin:0;counter-reset:p}
+.pains li{counter-increment:p;display:grid;grid-template-columns:64px 1fr;gap:10px;padding:22px 0;border-top:1px solid var(--line)}
+.pains li::before{content:counter(p,decimal-leading-zero);font:900 32px/1 var(--serif);color:var(--rouge)}
+.pains b{display:block;font-size:24px;margin-bottom:4px}
+.pains p{color:var(--muted)}
+
+/* mirror: personal vs company */
+.mirror{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border-radius:var(--r);overflow:hidden}
+.mirror .side{padding:44px 40px}
+.mirror .me{background:var(--ivory);color:var(--ink)}
+.mirror .co{background:var(--ink2);color:var(--ivory);border-left:1px solid #3a332c}
+.mirror h3{font-size:34px;margin-bottom:6px}
+.mirror .tag{font-size:20px;font-weight:700;color:var(--rouge)}
+.mirror .co .tag{color:var(--gold)}
+.mirror ul{list-style:none;padding:0;margin:22px 0 0}
+.mirror li{padding:14px 0 14px 38px;position:relative;border-top:1px solid rgba(127,110,90,.35)}
+.mirror li::before{content:"";position:absolute;left:4px;top:26px;width:18px;height:2px;background:currentColor}
+.mirror-fig{margin-top:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.mirror-fig img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%}
+.mirror-fig blockquote{margin:0;font:600 30px/1.55 var(--serif)}
+.mirror-fig blockquote span{color:var(--gold)}
+
+/* timeline */
+.tl-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;margin-top:44px;align-items:start}
+.tl-wrap img{border-radius:var(--r);aspect-ratio:16/9;object-fit:cover;width:100%}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
+.tl li{position:relative;padding:0 0 30px 34px}
+.tl li::before{content:"";position:absolute;left:-9px;top:10px;width:16px;height:16px;border-radius:50%;background:var(--ivory);border:2px solid var(--ink)}
+.tl li.hi::before{background:var(--rouge);border-color:var(--rouge)}
+.tl time{font:700 22px/1.4 var(--serif);color:var(--rouge);font-variant-numeric:tabular-nums}
+.tl b{display:block;font-size:24px}
+.tl p{color:var(--muted)}
+.note{margin-top:18px;font-size:20px;color:var(--muted);border-left:3px solid var(--rouge);padding-left:14px}
+
+/* host */
+.host{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
+.host img{border-radius:50%;aspect-ratio:1;object-fit:cover;width:100%}
+.host h3{font-size:36px;margin:6px 0 14px}
+.host .pts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.host .pts li{padding:12px 18px;background:var(--ivory);border-radius:10px}
+
+/* tickets */
+.tickets{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:44px;align-items:stretch}
+.ticket{background:var(--ivory);color:var(--ink);border-radius:var(--r);padding:34px 30px;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
+.ticket.feat{border-color:var(--gold);transform:translateY(-8px)}
+.ticket h3{font-size:28px}
+.ticket .price{font:900 60px/1 var(--serif);font-variant-numeric:tabular-nums;margin:8px 0}
+.ticket .price small{font:500 22px var(--sans);margin-right:6px}
+.ticket ul{padding-left:1.1em;margin:0 0 14px;color:var(--muted)}
+.ticket .btn{margin-top:auto}
+.ticket.info{background:transparent;color:var(--ivory);border:2px solid #4a4038}
+.ticket.info img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:8px}
+.ticket.info p{color:#e7dccb}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;margin-top:40px;align-items:start}
+.faq-grid img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%;position:sticky;top:110px}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 48px 22px 0;font-weight:700;font-size:23px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:16px;font:400 34px/1 var(--serif);color:var(--rouge);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--muted)}
+
+/* share */
+.share-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;margin-top:44px;align-items:start}
+.poster{position:relative;border-radius:var(--r);overflow:hidden;color:var(--ivory);background:var(--ink)}
+.poster img{width:100%;object-fit:cover;opacity:.55}
+.poster.v img{aspect-ratio:4/5}.poster.h img{aspect-ratio:16/9}
+.poster .ov{position:absolute;inset:0;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(180deg,rgba(29,26,23,.2) 20%,rgba(29,26,23,.88) 75%)}
+.poster h3{font-size:clamp(28px,3vw,40px);font-weight:900}
+.poster h3 em{font-style:normal;color:#e86a55}
+.poster p{font-size:20px;margin-top:8px}
+.dl-row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.dl-row .btn{min-height:48px}
+.share-box{margin-top:28px;background:var(--ink2);border-radius:var(--r);padding:28px}
+.share-box textarea{width:100%;min-height:150px;background:var(--ink);color:var(--ivory);border:1px solid #4a4038;border-radius:10px;padding:14px;font:400 20px/1.6 var(--sans);resize:vertical}
+.share-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:var(--ivory);padding:14px 22px;border-radius:999px;font-size:20px;z-index:99;transition:transform .25s}
+.toast.show{visibility:visible;transform:translateX(-50%) translateY(0)}
+
+/* form */
+.signup{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start;margin-top:40px}
+.signup aside img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:22px}
+.signup aside ol{padding-left:1.2em;margin:0;color:var(--muted)}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:36px}
+.field{margin-bottom:22px}
+.field label,.field legend{display:block;font-weight:700;font-size:21px;margin-bottom:8px;padding:0}
+.req{color:var(--rouge)}
+fieldset{border:0;padding:0;margin:0 0 22px}
+input[type=text],input[type=tel],input[type=email],input[type=number],select,textarea{width:100%;min-height:56px;border:2px solid var(--line);border-radius:10px;padding:10px 14px;font:400 21px/1.4 var(--sans);background:var(--ivory);color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 3px rgba(163,53,43,.25)}
+.radio-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.radio-cards label{display:flex;gap:12px;align-items:center;border:2px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;font-weight:500;margin:0}
+.radio-cards input{font-size:20px;width:22px;height:22px;accent-color:var(--rouge)}
+.radio-cards label:has(input:checked){border-color:var(--rouge);background:#fbefec}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hint{font-size:20px;color:var(--muted);margin-top:6px}
+.err{display:none;font-size:20px;color:var(--rouge);font-weight:700;margin-top:6px}
+.field.bad input,.field.bad select{border-color:var(--rouge)}
+.field.bad .err,fieldset.bad .err{display:block}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:20px}
+.agree input{font-size:20px;width:22px;height:22px;margin-top:6px;accent-color:var(--rouge)}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;border-top:2px solid var(--ink);margin-top:8px;font-weight:700}
+.total b{font:900 36px var(--serif);color:var(--rouge);font-variant-numeric:tabular-nums}
+form .btn.primary{width:100%;min-height:60px;font-size:22px}
+.success{display:none;background:#fff;border:2px solid var(--rouge);border-radius:var(--r);padding:40px}
+.success.show{display:block}
+.success h3{font-size:36px;margin-bottom:10px}
+.success ol{padding-left:1.2em}
+
+/* footer */
+footer{background:var(--ink);color:var(--ivory);padding:48px 0 56px;font-size:20px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 26px}
+footer a{color:var(--gold);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* responsive */
+@media (max-width:980px){
+  .hero .wrap,.pain-grid,.tl-wrap,.faq-grid,.share-grid,.signup,.mirror-fig{grid-template-columns:1fr}
+  .pain-grid figure,.faq-grid img{position:static}
+  .hero-fig{max-width:560px;margin-left:0!important}
+  .datebadge{left:16px}
+  .tickets{grid-template-columns:1fr}
+  .ticket.feat{transform:none}
+  .host{grid-template-columns:1fr}
+  .host img{max-width:280px}
+  section{padding:72px 0}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .mirror{grid-template-columns:1fr}
+  .mirror .co{border-left:0}
+  .mirror .side{padding:32px 24px}
+  .facts dd{font-size:20px}
+  .facts div:nth-child(odd){padding-right:10px}
+  .hero{padding-top:28px}
+  .two,.radio-cards{grid-template-columns:1fr}
+  form{padding:24px 18px}
+  .cd{gap:8px}.cd div{min-width:56px}.cd b{font-size:34px}
+  .brand small{display:none}
+  .top .wrap{height:72px}.nav{top:72px}
+  .cta-row .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">AI 形象講座<small>12/02（三）14:00–17:00</small></a>
+    <a class="btn primary mreg" href="#signup">報名</a>
+    <button class="burger" aria-label="開啟選單" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#why">你是不是也</a>
+      <a href="#gain">帶走什麼</a>
+      <a href="#flow">流程</a>
+      <a href="#ticket">費用</a>
+      <a href="#faq">常見問題</a>
+      <a href="#share">EDM・分享</a>
+      <a class="btn primary" href="#signup">立即報名</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">台灣形象設計發展協會 主辦</span>
+      <h1><span class="split">用<em>AI</em>優化個人形象</span><span class="split">和提高公司競爭力</span></h1>
+      <p class="lede">一個下午，讓別人第一眼就記住你，也讓你的公司在客戶心中先一步被看見。</p>
+      <dl class="facts">
+        <div><dt>日期</dt><dd>2026/12/02（三）</dd></div>
+        <div><dt>時間</dt><dd>14:00–17:00</dd></div>
+        <div><dt>地點</dt><dd class="tbd">確認中（另行通知）</dd></div>
+        <div><dt>費用</dt><dd>會員 NT$400／非會員 NT$600</dd></div>
+      </dl>
+      <div class="cta-row">
+        <a class="btn primary" href="#signup">立即線上報名 →</a>
+        <a class="btn" href="#gain">看課程內容</a>
+      </div>
+      <div class="quick">
+        <a class="btn" href="edm/ai-image-1202-edm-portrait.webp" download>下載 EDM</a>
+        <button class="btn" type="button" data-share>轉發分享</button>
+        <a class="btn" id="gcal" href="#" target="_blank" rel="noopener">加入 Google 行事曆</a>
+      </div>
+    </div>
+    <div>
+      <figure class="hero-fig" style="margin:0">
+        <img data-slot="IMG-001" src="images/img-001.webp" alt="一半是真實人像、一半是 AI 數位光點的形象示意，象徵用 AI 優化個人形象" width="800" height="1000">
+        <div class="datebadge"><b>12.02</b><span>星期三 下午</span></div>
+      <div class="countdown" aria-live="polite">
+        <span class="lbl" id="cd-lbl">距離開講還有</span>
+        <div class="cd" id="cd">
+          <div><b id="d">--</b><span>天</span></div>
+          <div><b id="h">--</b><span>時</span></div>
+          <div><b id="m">--</b><span>分</span></div>
+          <div><b id="s">--</b><span>秒</span></div>
+        </div>
+        <span class="cd-state" id="cd-state" hidden></span>
+      </div>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section id="why" class="sand">
+  <div class="wrap">
+    <p class="eyebrow">你是不是也……</p>
+    <h2 class="sec-h">形象沒跟上，<br>機會就悄悄走了</h2>
+    <p class="sec-p">這些情況，在個人與企業身上都很常見。好消息是，現在用 AI 就能補上大部分的落差。</p>
+    <div class="pain-grid">
+      <figure><img data-slot="IMG-002" src="images/img-002.webp" alt="一排職場人士中，只有一位被框起來、特別被注意到的示意" width="1000" height="563"></figure>
+      <ol class="pains">
+        <li><div><b>大頭照、名片好幾年沒換</b><p>線上第一印象停在過去，跟現在的你對不起來。</p></div></li>
+        <li><div><b>不知道自己適合什麼風格</b><p>穿搭、色彩、髮型都靠感覺，請顧問又擔心預算。</p></div></li>
+        <li><div><b>自我介紹講不出亮點</b><p>經歷很多，卻總是說不出讓人記得的那一句。</p></div></li>
+        <li><div><b>公司簡介和社群看起來很普通</b><p>產品不差，但視覺和文案讓客戶感覺不到專業。</p></div></li>
+        <li><div><b>想用 AI，但不知道從哪開始</b><p>工具一大堆，聽過很多，真正用在工作上的很少。</p></div></li>
+        <li><div><b>團隊對外形象不一致</b><p>每個人的簡報、貼文、照片各做各的，品牌感被稀釋。</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- GAIN: mirror -->
+<section id="gain" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">你會帶走什麼</p>
+    <h2 class="sec-h">一面鏡子，照兩個你</h2>
+    <p class="sec-p">同一套 AI 方法，往內照亮個人形象，往外放大公司的競爭力。</p>
+    <div class="mirror">
+      <div class="side me">
+        <span class="tag">鏡子這一側｜個人</span>
+        <h3>用 AI 優化個人形象</h3>
+        <ul>
+          <li>用 AI 分析自己的風格與色彩方向，找到適合的形象定位</li>
+          <li>產出更專業的大頭照與社群照片的做法</li>
+          <li>寫出讓人記得的自我介紹與個人簡介</li>
+          <li>把形象一致地用在名片、簡報與社群上</li>
+        </ul>
+      </div>
+      <div class="side co">
+        <span class="tag">鏡子那一側｜公司</span>
+        <h3>用 AI 提高公司競爭力</h3>
+        <ul>
+          <li>用 AI 快速做出品牌視覺、海報與行銷素材</li>
+          <li>讓公司簡介、提案與文案更有說服力</li>
+          <li>建立團隊一致的對外形象規範</li>
+          <li>把 AI 變成每天都用得上的工作流程</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mirror-fig">
+      <img data-slot="IMG-003" src="images/img-003.webp" alt="左側是個人側臉剪影，右側是上升的商業圖表，以鏡面分割呈現" width="1000" height="750">
+      <blockquote>形象不是包裝，<br>是讓別人<span>更快看懂你</span>的方式。<br>AI，讓這件事變得更容易。</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow">
+  <div class="wrap">
+    <p class="eyebrow">講座流程（暫定）</p>
+    <h2 class="sec-h">三個小時，一路帶到能用</h2>
+    <div class="tl-wrap">
+      <div>
+        <img data-slot="IMG-004" src="images/img-004.webp" alt="小型講座教室中，學員一邊聽講一邊用筆電與手機實作 AI 工具" width="1000" height="563">
+        <p class="note">流程為暫定安排，實際內容以當天講師規劃為準；建議提早 10 分鐘到場報到。</p>
+      </div>
+      <ol class="tl">
+        <li><time>14:00–14:10</time><b>開場</b><p>為什麼形象就是競爭力。</p></li>
+        <li class="hi"><time>14:10–15:00</time><b>AI × 個人形象</b><p>風格定位、照片、自我介紹，一步步示範。</p></li>
+        <li><time>15:00–15:15</time><b>中場休息</b><p>交流與提問。</p></li>
+        <li class="hi"><time>15:15–16:15</time><b>AI × 公司競爭力</b><p>品牌視覺、行銷素材、提案文案的 AI 做法。</p></li>
+        <li><time>16:15–16:45</time><b>現場實作</b><p>帶著手機或筆電，當場做出屬於你的作品。</p></li>
+        <li><time>16:45–17:00</time><b>問答與交流</b><p>把你的問題帶回答案。</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- HOST -->
+<section id="host" class="sand">
+  <div class="wrap host">
+    <img data-slot="IMG-005" src="images/img-005.webp" alt="優雅的形象設計工作室一角，象徵台灣形象設計發展協會" width="800" height="800">
+    <div>
+      <p class="eyebrow">主辦單位</p>
+      <h3>台灣形象設計發展協會</h3>
+      <p class="sec-p">長期推動形象設計專業的發展，這次把 AI 帶進形象設計，讓個人與企業都能用更省力的方式，呈現更好的自己。</p>
+      <ul class="pts">
+        <li>講師資訊即將公布</li>
+        <li>協會會員享優惠價 NT$400</li>
+        <li>報名後由協會以電話或 Email 通知地點與繳費方式</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TICKETS -->
+<section id="ticket" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">場次與費用</p>
+    <h2 class="sec-h">一場講座，兩種票價</h2>
+    <p class="sec-p">2026/12/02（三）14:00–17:00，地點確認中。費用含講座與現場實作。</p>
+    <div class="tickets">
+      <div class="ticket feat">
+        <h3>協會會員</h3>
+        <div class="price"><small>NT$</small>400</div>
+        <ul><li>台灣形象設計發展協會會員</li><li>報名時請選「會員」</li></ul>
+        <a class="btn primary" href="#signup" data-pick="member">以會員身分報名</a>
+      </div>
+      <div class="ticket">
+        <h3>非會員</h3>
+        <div class="price"><small>NT$</small>600</div>
+        <ul><li>一般大眾、企業主、上班族皆可</li><li>想加入協會可於當天詢問</li></ul>
+        <a class="btn" href="#signup" data-pick="guest">以非會員身分報名</a>
+      </div>
+      <div class="ticket info">
+        <img data-slot="IMG-006" src="images/img-006.webp" alt="城市街景中的講座場地入口，暖色燈光" width="1000" height="563">
+        <h3>地點與交通</h3>
+        <p>地點確認中。確定後會更新在這一頁，並通知所有報名者。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow">常見問題</p>
+    <h2 class="sec-h">報名前，你可能想知道</h2>
+    <div class="faq-grid">
+      <div>
+        <details open><summary>費用多少？怎麼繳？</summary><p>協會會員 NT$400，非會員 NT$600。送出報名後，協會會以電話或 Email 通知繳費方式，完成繳費才算報名成功。</p></details>
+        <details><summary>我完全不懂 AI，也聽得懂嗎？</summary><p>可以。講座從零開始示範，會一步步帶著做，不需要任何程式或設計基礎。</p></details>
+        <details><summary>需要帶什麼？</summary><p>請帶手機（建議也帶筆電），手機請先充飽電。若想現場優化自己的照片，可以準備 1～3 張近照。</p></details>
+        <details><summary>地點在哪裡？</summary><p>地點確認中，確定後會更新在本頁，並通知所有已報名的朋友。</p></details>
+        <details><summary>怎麼確認我是不是會員？</summary><p>如果不確定自己的會員身分，可以先選「非會員」送出，並在備註寫上「確認會員身分」，協會會與你聯繫。</p></details>
+        <details><summary>可以幫同事、朋友一起報名嗎？</summary><p>可以。表單中填寫同行人數，並在備註寫上同行者姓名；費用依每位的身分計算。</p></details>
+        <details><summary>報名後不能參加，可以退費嗎？</summary><p>退費方式以主辦單位公告為準，請直接與台灣形象設計發展協會聯繫。</p></details>
+      </div>
+      <img data-slot="IMG-007" src="images/img-007.webp" alt="兩個對話框，象徵講座前的問答與交流" width="1000" height="750">
+    </div>
+  </div>
+</section>
+
+<!-- SHARE / EDM -->
+<section id="share" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">EDM 下載・轉發分享</p>
+    <h2 class="sec-h">好東西，轉給需要的人</h2>
+    <p class="sec-p">直式 EDM 適合 LINE 和 IG 限動，橫式適合 Facebook 和 Email。下載後直接轉傳就好。</p>
+    <div class="share-grid">
+      <div>
+        <div class="poster v">
+          <img data-slot="IMG-008" src="images/img-008.webp" alt="深色背景上的金色光環與人像側臉線條，直式海報背景" width="800" height="1000">
+          <div class="ov"><h3>用<em>AI</em>優化個人形象<br>和提高公司競爭力</h3><p>12/02（三）14:00–17:00<br>會員 NT$400／非會員 NT$600</p></div>
+        </div>
+        <div class="dl-row">
+          <a class="btn light" href="edm/ai-image-1202-edm-portrait.webp" download>下載直式 EDM</a>
+          <a class="btn light" href="edm/ai-image-1202-edm.pdf" download>下載 PDF</a>
+        </div>
+      </div>
+      <div>
+        <div class="poster h">
+          <img data-slot="IMG-009" src="images/img-009.webp" alt="深色背景上的金色光環與人像側臉線條，橫式海報背景" width="1000" height="563">
+          <div class="ov"><h3>用<em>AI</em>優化個人形象和提高公司競爭力</h3><p>台灣形象設計發展協會 主辦｜12/02（三）下午</p></div>
+        </div>
+        <div class="dl-row">
+          <a class="btn light" href="edm/ai-image-1202-edm-landscape.webp" download>下載橫式 EDM</a>
+          <a class="btn light" href="edm/edm-email.html" target="_blank" rel="noopener">Email 版 EDM</a>
+        </div>
+        <div class="share-box">
+          <label for="share-text" style="font-weight:700;display:block;margin-bottom:10px">一鍵複製轉傳文案</label>
+          <textarea id="share-text" readonly>【12/02（三）下午】用AI優化個人形象和提高公司競爭力
+一個下午，讓別人第一眼就記住你，也讓公司先一步被看見。
+⏰ 14:00–17:00
+💰 會員 NT$400／非會員 NT$600
+主辦：台灣形象設計發展協會
+👉 線上報名：</textarea>
+          <div class="share-btns">
+            <button class="btn primary" type="button" id="copy-text">複製文案</button>
+            <a class="btn light" id="sh-line" href="#" target="_blank" rel="noopener">分享到 LINE</a>
+            <a class="btn light" id="sh-fb" href="#" target="_blank" rel="noopener">分享到 Facebook</a>
+            <button class="btn light" type="button" id="copy-link">複製連結</button>
+            <button class="btn light" type="button" data-share>更多分享方式</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNUP -->
+<section id="signup" class="sand">
+  <div class="wrap">
+    <p class="eyebrow">線上報名</p>
+    <h2 class="sec-h">留下資料，名額替你保留</h2>
+    <div class="signup">
+      <aside>
+        <img data-slot="IMG-010" src="images/img-010.webp" alt="桌上的報名表與勾選完成的記號" width="1000" height="750">
+        <p style="font-weight:700;margin-bottom:8px">報名流程</p>
+        <ol>
+          <li>填寫右側表單並送出</li>
+          <li>協會以電話或 Email 通知繳費方式與地點</li>
+          <li>完成繳費，報名成功</li>
+          <li>12/02（三）13:50 前到場報到</li>
+        </ol>
+      </aside>
+      <div>
+        <form data-works-form="ai-image-1202" id="form" novalidate>
+          <div class="two">
+            <div class="field"><label for="f-name">姓名 <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required><p class="err">請填寫姓名</p></div>
+            <div class="field"><label for="f-phone">手機 <span class="req">*</span></label><input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="0912345678" required><p class="err">請填寫 09 開頭的 10 碼手機號碼</p></div>
+          </div>
+          <div class="field"><label for="f-email">Email <span class="req">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err">請填寫正確的 Email</p></div>
+          <fieldset id="f-role">
+            <legend>身分 <span class="req">*</span></legend>
+            <div class="radio-cards">
+              <label><input type="radio" name="member" value="會員 NT$400" data-price="400">協會會員 NT$400</label>
+              <label><input type="radio" name="member" value="非會員 NT$600" data-price="600">非會員 NT$600</label>
+            </div>
+            <p class="err">請選擇身分</p>
+          </fieldset>
+          <div class="two">
+            <div class="field"><label for="f-company">公司／職稱</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+            <div class="field"><label for="f-count">報名人數（含自己）</label><input id="f-count" name="count" type="number" min="1" max="20" value="1"><p class="err">人數請填 1–20</p></div>
+          </div>
+          <div class="field"><label for="f-src">從哪裡知道這場講座？</label>
+            <select id="f-src" name="source"><option value="">請選擇</option><option>協會通知</option><option>朋友轉傳</option><option>LINE</option><option>Facebook</option><option>Email EDM</option><option>其他</option></select></div>
+          <div class="field"><label for="f-note">備註</label><textarea id="f-note" name="note" rows="3" placeholder="同行者姓名、想問講師的問題…"></textarea></div>
+          <div class="field"><label class="agree"><input type="checkbox" name="agree" value="同意" required>我同意主辦單位使用以上資料聯繫本次活動事宜</label><p class="err">請勾選同意</p></div>
+          <div class="total"><span>預估費用</span><b id="total">—</b></div>
+          <button class="btn primary" type="submit">送出報名</button>
+          <p class="hint" style="text-align:center">送出後不會立即扣款，協會會再與你聯繫繳費。</p>
+        </form>
+        <div class="success" id="success" tabindex="-1" role="status">
+          <p class="eyebrow">報名已送出</p>
+          <h3><span id="ok-name"></span>，謝謝你！</h3>
+          <p>我們已收到你的報名資料，接下來：</p>
+          <ol>
+            <li>協會會以電話或 Email 通知<b>繳費方式</b>與<b>講座地點</b></li>
+            <li>完成繳費後，報名才算成功</li>
+            <li>12/02（三）14:00 開講，請帶手機或筆電</li>
+          </ol>
+          <div class="share-btns" style="margin-top:20px">
+            <a class="btn primary" id="gcal2" href="#" target="_blank" rel="noopener">加入 Google 行事曆</a>
+            <a class="btn" href="ai-image-1202.ics" download>下載 iPhone／Outlook 行事曆</a>
+            <button class="btn" type="button" data-share>分享給朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>主辦｜台灣形象設計發展協會</p>
+    <nav aria-label="頁尾連結">
+      <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">本網頁由 TAVA AI 製作</a>
+      <a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a>
+      <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a>
+      <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var START=new Date('2026-12-02T14:00:00+08:00'), END=new Date('2026-12-02T17:00:00+08:00');
+  var TITLE='用AI優化個人形象和提高公司競爭力';
+  var url=location.href.split('#')[0];
+
+  // menu
+  var bg=document.querySelector('.burger'), nav=document.getElementById('nav');
+  bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰';});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.textContent='☰';}});
+
+  // countdown
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var now=new Date(), st=document.getElementById('cd-state'), cd=document.getElementById('cd'), lbl=document.getElementById('cd-lbl');
+    if(now>=END){cd.hidden=true;lbl.hidden=true;st.hidden=false;st.textContent='本場講座已圓滿結束，謝謝大家！';return;}
+    if(now>=START){cd.hidden=true;lbl.hidden=true;st.hidden=false;st.textContent='講座進行中（14:00–17:00）';return;}
+    var t=Math.floor((START-now)/1000);
+    document.getElementById('d').textContent=Math.floor(t/86400);
+    document.getElementById('h').textContent=pad(Math.floor(t%86400/3600));
+    document.getElementById('m').textContent=pad(Math.floor(t%3600/60));
+    document.getElementById('s').textContent=pad(t%60);
+  }
+  tick(); setInterval(tick,1000);
+
+  // calendar
+  var g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(TITLE)+'&dates=20261202T060000Z/20261202T090000Z&details='+encodeURIComponent('台灣形象設計發展協會主辦｜地點確認中，將另行通知\n'+url)+'&ctz=Asia/Taipei';
+  document.getElementById('gcal').href=g; document.getElementById('gcal2').href=g;
+
+  // share
+  var toast=document.getElementById('toast'), tt;
+  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},2200);}
+  var ta=document.getElementById('share-text'); ta.value=ta.value.trim()+url;
+  function copy(txt,msg){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(function(){say(msg)},fallback);}else fallback();
+    function fallback(){var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');say(msg)}catch(e){say('請手動複製')}t.remove();}
+  }
+  document.getElementById('copy-text').onclick=function(){copy(ta.value,'文案已複製，貼到 LINE 或 FB 就能轉傳')};
+  document.getElementById('copy-link').onclick=function(){copy(url,'連結已複製')};
+  document.getElementById('sh-line').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(TITLE);
+  document.getElementById('sh-fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:TITLE,text:ta.value.replace(url,''),url:url}).catch(function(){});}
+    else{copy(ta.value,'分享文案與連結已複製');}
+  });});
+
+  // ticket pick
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){
+    var v=a.dataset.pick==='member'?'400':'600';
+    var r=document.querySelector('input[name=member][data-price="'+v+'"]'); r.checked=true; calc();
+  });});
+
+  // form
+  var f=document.getElementById('form');
+  function calc(){
+    var r=f.querySelector('input[name=member]:checked'), n=parseInt(f.count.value,10)||1;
+    document.getElementById('total').textContent=r?'NT$'+(r.dataset.price*n).toLocaleString():'—';
+  }
+  f.addEventListener('change',calc); f.count.addEventListener('input',calc);
+  function mark(el,bad){(el.closest('.field')||el.closest('fieldset')).classList.toggle('bad',bad);}
+  function check(el){
+    var v=(el.value||'').trim(), ok=true;
+    if(el.name==='name') ok=v.length>0;
+    if(el.name==='phone'){v=v.replace(/[\s-]/g,'');ok=/^09\d{8}$/.test(v);}
+    if(el.name==='email') ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(el.name==='count'){var n=parseInt(v,10);ok=n>=1&&n<=20;}
+    if(el.name==='agree') ok=el.checked;
+    mark(el,!ok); return ok;
+  }
+  ['name','phone','email','count'].forEach(function(n){f[n].addEventListener('blur',function(){check(f[n])});f[n].addEventListener('input',function(){if(f[n].closest('.field').classList.contains('bad'))check(f[n])});});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true, first=null;
+    ['name','phone','email','count'].forEach(function(n){if(!check(f[n])){ok=false;first=first||f[n];}});
+    var role=f.querySelector('input[name=member]:checked');
+    document.getElementById('f-role').classList.toggle('bad',!role); if(!role){ok=false;first=first||f.querySelector('input[name=member]');}
+    if(!check(f.agree)){ok=false;first=first||f.agree;}
+    if(!ok){first.focus();say('還有欄位需要填寫');return;}
+    document.getElementById('ok-name').textContent=f.name.value.trim();
+    f.hidden=true; var s=document.getElementById('success'); s.classList.add('show'); s.focus();
+    s.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+})();
+</script>
+</body>
+</html>
