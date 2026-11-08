@@ -73,7 +73,7 @@ p{margin:0}
 .cta-row{display:flex;flex-wrap:wrap;gap:14px}
 .hero-fig{position:relative;max-width:430px;margin-left:auto!important}
 .hero-fig img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--sand2)}
-.datebadge{position:absolute;left:-28px;top:28px;background:var(--ink);color:var(--ivory);padding:18px 24px;border-radius:12px;font-family:var(--serif);box-shadow:0 18px 40px rgba(29,26,23,.25)}
+.datebadge{position:absolute;left:-28px;bottom:212px;background:var(--ink);color:var(--ivory);padding:18px 24px;border-radius:12px;font-family:var(--serif);box-shadow:0 18px 40px rgba(29,26,23,.25)}
 .datebadge b{display:block;font-size:56px;line-height:1;color:var(--gold)}
 .datebadge span{font:500 20px/1.4 var(--sans)}
 .countdown{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:18px 22px;background:var(--ink);color:var(--ivory);border-radius:var(--r)}
@@ -133,6 +133,26 @@ section{padding:96px 0}
 .tl b{display:block;font-size:24px}
 .tl p{color:var(--muted)}
 .note{margin-top:18px;font-size:20px;color:var(--muted);border-left:3px solid var(--rouge);padding-left:14px}
+
+/* speakers */
+.sp{max-width:900px;margin:0 auto}
+.sp-card{background:var(--ivory);border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.sp-top{display:grid;grid-template-columns:280px 1fr}
+.sp-top img{width:100%;height:100%;min-height:320px;object-fit:cover;object-position:50% 10%;display:block}
+.sp-top .meta{padding:28px 30px 22px}
+.sp-top .role{font-weight:700;color:var(--rouge);font-size:20px}
+.sp-top h3{font-size:44px;font-weight:900;margin:6px 0 12px}
+.sp-top .motto{font:700 24px/1.6 var(--serif);color:var(--ink2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.stats div{padding:16px 18px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:900 38px/1.1 var(--serif);color:var(--rouge)}
+.stats span{font-size:20px;color:var(--muted);line-height:1.4;display:block}
+.sp-body{padding:24px 30px 30px}
+.sp-body ul{margin:0 0 18px;padding-left:1.1em}
+.sp-body li{margin-bottom:8px}
+.sp-body .more{font-weight:700;color:var(--rouge)}
+@media (max-width:700px){.sp-top{grid-template-columns:1fr}.sp-top img{aspect-ratio:4/3;min-height:0;height:auto}.stats{grid-template-columns:1fr}.stats div+div{border-left:0;border-top:1px solid var(--line)}}
 
 /* host */
 .host{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
@@ -224,7 +244,8 @@ footer a:hover{text-decoration:underline}
   .hero .wrap,.pain-grid,.tl-wrap,.faq-grid,.share-grid,.signup,.mirror-fig{grid-template-columns:1fr}
   .pain-grid figure,.faq-grid img{position:static}
   .hero-fig{max-width:560px;margin-left:0!important}
-  .datebadge{left:16px}
+  .datebadge{position:relative;left:auto;bottom:auto;display:inline-block;margin:-44px 0 0 16px}
+  .hero-fig .countdown{position:static;margin:14px 0 0}
   .tickets{grid-template-columns:1fr}
   .ticket.feat{transform:none}
   .host{grid-template-columns:1fr}
@@ -259,6 +280,7 @@ footer a:hover{text-decoration:underline}
       <a href="#why">你是不是也</a>
       <a href="#gain">帶走什麼</a>
       <a href="#flow">流程</a>
+      <a href="#speakers">講師</a>
       <a href="#ticket">費用</a>
       <a href="#faq">常見問題</a>
       <a href="#share">EDM・分享</a>
@@ -387,6 +409,41 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
+<!-- SPEAKER -->
+<section id="speakers">
+  <div class="wrap">
+    <p class="eyebrow">講師介紹</p>
+    <h2 class="sec-h">認識今天的主講人</h2>
+    <div class="sp">
+      <article class="sp-card">
+        <div class="sp-top">
+          <img src="images/coach.webp" alt="大樹教練吳大樹照片" width="633" height="631" loading="lazy">
+          <div class="meta">
+            <p class="role">主講講師</p>
+            <h3>大樹教練</h3>
+            <p class="motto">用三歲小孩都聽得懂的話，講 AI。把複雜的事，講得很簡單。</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div><b>27年</b><span>教育訓練資歷</span></div>
+          <div><b>6,000+</b><span>場演講場次</span></div>
+          <div><b>10萬+</b><span>人次受益學員</span></div>
+        </div>
+        <div class="sp-body">
+          <ul>
+            <li>大樹教育顧問 創辦人、海餅乾俱樂部 創辦人</li>
+            <li>AI 百人導師團隊 發起人、BNI 大台南南區 執行董事</li>
+            <li>演講足跡遍及台灣、中國大陸、新加坡、馬來西亞</li>
+            <li>「大樹小講．無話不談」公益巡講，2013 年至今</li>
+          </ul>
+          <p>2026 年帶著「零基礎學 AI」從台南、嘉義、高雄一路講到金門，場場座無虛席。他的課只有一個原則：不是聽懂就好，是當天就做出一個屬於你的東西。</p>
+          <p style="margin-top:14px"><a class="more" href="https://event.bymyway.com/curated/coachwu/" target="_blank" rel="noopener">看大樹教練完整介紹 ↗</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- HOST -->
 <section id="host" class="sand">
   <div class="wrap host">
@@ -396,7 +453,7 @@ footer a:hover{text-decoration:underline}
       <h3>台灣形象設計發展協會</h3>
       <p class="sec-p">長期推動形象設計專業的發展，這次把 AI 帶進形象設計，讓個人與企業都能用更省力的方式，呈現更好的自己。</p>
       <ul class="pts">
-        <li>講師資訊即將公布</li>
+        <li>主講：大樹教練</li>
         <li>協會會員享優惠價 NT$400</li>
         <li>報名後由協會以電話或 Email 通知繳費方式</li>
       </ul>
